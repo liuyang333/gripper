@@ -2,16 +2,15 @@
 
 Copyright (c) 2026 Yangyang, Industrial AI Group, University of Auckland.
 
-This repository holds the hardware design of the gripper and the Python code that builds and controls it. It is not released under a single licence. Each top-level folder carries its own licence file, and the terms in that file apply to the contents of that folder only.
+This repository holds the hardware design of the gripper and the Python code that controls it. It is not released under a single licence. Each top-level folder carries its own licence file, and the terms in that file apply to the contents of that folder only.
 
 | Folder | Contents | Licence | SPDX identifier |
 |---|---|---|---|
-| `cad/` | Hardware design files: STEP model, STL and 3MF print files, print and assembly notes | CERN Open Hardware Licence Version 2, Permissive | `CERN-OHL-P-2.0` |
-| `scripts/` | Fusion 360 API scripts that generate and check the model: `GrBuild7.py`, `GrCheck7.py`, `gr_gear.py`, `GrRun7.py` | MIT License | `MIT` |
+| `cad/` | Hardware design files: Fusion 360 model, STEP model, print plate view | CERN Open Hardware Licence Version 2, Permissive | `CERN-OHL-P-2.0` |
 | `control/` | `gripper-control` Python package: OPC UA server, servo driver and client | MIT License | `MIT` |
-| `docs/images/` | Photographs and model views of the gripper | CERN Open Hardware Licence Version 2, Permissive | `CERN-OHL-P-2.0` |
+| `docs/` | Bill of materials, assembly guide, photographs and model views | CERN Open Hardware Licence Version 2, Permissive | `CERN-OHL-P-2.0` |
 
-The licence texts are in `cad/LICENSE`, `scripts/LICENSE` and `control/LICENSE`. `docs/images/` uses the text in `cad/LICENSE`. The copyright and licence notice for the hardware design is in `cad/NOTICE.md`.
+The licence texts are in `cad/LICENSE` and `control/LICENSE`. The `docs/` folder uses the text in `cad/LICENSE`. The copyright and licence notice for the hardware design is in `cad/NOTICE.md`.
 
 Files added to a folder take that folder's licence unless the file carries its own notice.
 
