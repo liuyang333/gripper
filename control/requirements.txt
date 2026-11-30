@@ -1,0 +1,7 @@
+asyncua>=1.1.5
+cryptography>=43.0.1
+# 接夹爪的那台机器才需要（串口 + Dynamixel SDK）
+pyserial>=3.5
+dynamixel-sdk>=3.7.31
+# store 选 mysql 后端时才需要
+mysql-connector-python>=8.0
