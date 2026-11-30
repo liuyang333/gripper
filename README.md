@@ -31,7 +31,7 @@ The repository carries the whole path from model to motion: the parametric Fusio
 | Material | PETG; pads TPU, foam or rubber |
 | Revision | r7, 2026-11-30 |
 
-![View into the drive side: pinion centred between the two racks, rails along the top and bottom edges of the plate, a pad on each finger](docs/images/gripper-drive.jpg)
+![Face-on view of the drive side: pinion centred between the two racks, rails along the top and bottom edges of the plate, a foam pad on the left finger and a textured rubber pad on the right finger](docs/images/gripper-drive.jpg)
 
 ## Contents and licences
 
@@ -89,8 +89,6 @@ No heat-set inserts are used.
 ## Assembly
 
 Driver access and insertion paths for these steps are checked in the model.
-
-![Side view on the robot: the printed adapter behind the base plate, a rail and a finger carriage with its four screws](docs/images/gripper-side.jpg)
 
 ### On the bench
 
